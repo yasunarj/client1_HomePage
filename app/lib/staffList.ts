@@ -22,7 +22,7 @@ export const staffList = [
     xHandle: "ashiiii_aufguss",
   },
   {
-    name: "SŸCO",
+    name: "SŸOC",
     role: "フリー熱波師",
     src: "/images/feretto.jpg",
     description:
