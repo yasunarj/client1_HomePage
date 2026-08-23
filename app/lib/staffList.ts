@@ -22,12 +22,12 @@ export const staffList = [
     xHandle: "ashiiii_aufguss",
   },
   {
-    name: "フェレットしょ〜やん",
+    name: "SŸCO",
     role: "フリー熱波師",
-    src: "/images/feretto.png",
+    src: "/images/feretto.jpg",
     description:
       "アロマの香りに合わせたキレイなミュージックロウリュは、いい香りを熱波に乗せて届けます。",
-    handle: "ferret_shoyan_auf/",
+    handle: "syoc_37_aufguss/",
   },
   {
     name: "タンクトップ湯〜さく",
