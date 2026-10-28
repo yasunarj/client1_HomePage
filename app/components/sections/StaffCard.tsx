@@ -7,6 +7,7 @@ interface StaffCardProps {
   src: string;
   name: string;
   role: string;
+  title?: string;
   description: string;
   handle?: string;
   xHandle?: string;
@@ -66,6 +67,9 @@ const StaffCard = ({ staff }: { staff: StaffCardProps }) => {
           </a>
         )}
       </div>
+      {"title" in staff && staff.title && (
+        <p className="text-gray-600 text-center mb-3">{staff.title}</p>
+      )}
       <p className="text-gray-600 whitespace-pre-line text-left">
         {staff.description}
       </p>
