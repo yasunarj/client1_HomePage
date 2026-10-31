@@ -6,7 +6,9 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "dev:vinext": "vite dev --port 3001",
+    "build:vinext": "vite build"
   },
   "dependencies": {
     "@notionhq/client": "^2.3.0",
@@ -16,8 +18,8 @@
     "lucide-react": "^0.488.0",
     "next": "15.5.7",
     "postcss": "^8.5.3",
-    "react": "19.2.1",
-    "react-dom": "19.2.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
     "react-icons": "^5.5.0",
     "tailwindcss": "^4.1.4"
   },
@@ -26,8 +28,13 @@
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "@vitejs/plugin-rsc": "^0.5.38",
     "eslint": "^9",
     "eslint-config-next": "15.5.7",
-    "typescript": "^5"
-  }
+    "react-server-dom-webpack": "^19.3.1",
+    "typescript": "^5",
+    "vinext": "^0.0.7",
+    "vite": "^7.3.7"
+  },
+  "type": "module"
 }
