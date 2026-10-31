@@ -23,3 +23,7 @@ yarn-error.log*
 
 # vscodeなどエディタの設定（共有しないなら）
 .vscode
+
+# vinext
+.vinext/
+dist/
