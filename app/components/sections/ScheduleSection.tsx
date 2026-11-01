@@ -5,6 +5,10 @@ import ScheduleTitle from "./ScheduleTitle";
 import ScheduleCard from "./ScheduleCard";
 import { PageObjectResponse } from "@notionhq/client/build/src/api-endpoints";
 
+interface NotionResponse {
+  results: PageObjectResponse[];
+}
+
 interface ScheduleItem {
   title: string;
   date: string | null;
@@ -13,26 +17,27 @@ interface ScheduleItem {
 }
 
 const parseSchedulePage = (page: PageObjectResponse): ScheduleItem => {
+
   const props = page.properties;
 
   const title =
     "イベント内容" in props && props["イベント内容"].type === "title"
-      ? props["イベント内容"].title[0]?.plain_text ?? "タイトルなし"
+      ? (props["イベント内容"].title[0]?.plain_text ?? "タイトルなし")
       : "タイトルなし";
 
   const date =
     "日付" in props && props["日付"].type === "date"
-      ? props["日付"].date?.start ?? null
+      ? (props["日付"].date?.start ?? null)
       : null;
 
   const place =
     "場所" in props && props["場所"].type === "rich_text"
-      ? props["場所"].rich_text[0]?.plain_text ?? "場所未設定"
+      ? (props["場所"].rich_text[0]?.plain_text ?? "場所未設定")
       : "場所未設定";
 
   const time2 =
     "時間２" in props && props["時間２"].type === "date"
-      ? props["時間２"].date?.start ?? null
+      ? (props["時間２"].date?.start ?? null)
       : null;
 
   return { title, date, place, time2 };
@@ -53,12 +58,12 @@ export default async function ScheduleSection() {
           property: "日付",
           date: {
             on_or_after: new Date().toISOString().split("T")[0],
-          }
+          },
         },
         sorts: [{ property: "日付", direction: "ascending" }],
       }),
       cache: "no-store", // ← これが SSR を保証する
-    }
+    },
   );
 
   if (!res.ok) {
@@ -66,9 +71,9 @@ export default async function ScheduleSection() {
     throw new Error("Failed to fetch Notion data");
   }
 
-  const data = await res.json();
+  const data = (await res.json()) as NotionResponse;
   const scheduleList = (data.results as PageObjectResponse[]).map(
-    parseSchedulePage
+    parseSchedulePage,
   );
 
   return (

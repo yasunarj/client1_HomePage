@@ -27,3 +27,7 @@ yarn-error.log*
 # vinext
 .vinext/
 dist/
+.cloudflare/
+
+# Cloudflare Workersのローカル認証情報
+.dev.vars*
