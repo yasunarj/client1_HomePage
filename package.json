@@ -19,7 +19,7 @@
     "date-fns": "^4.1.0",
     "framer-motion": "^12.12.1",
     "lucide-react": "^0.488.0",
-    "next": "15.5.7",
+    "next": "15.5.28",
     "postcss": "^8.5.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
@@ -36,11 +36,19 @@
     "@vitejs/plugin-rsc": "^0.5.38",
     "cf": "^1.0.0-beta.26",
     "eslint": "^9",
-    "eslint-config-next": "15.5.7",
+    "eslint-config-next": "15.5.28",
     "react-server-dom-webpack": "^19.3.1",
     "typescript": "^5",
     "vinext": "^1.4.0",
     "vite": "^8.3.0"
   },
-  "type": "module"
+  "type": "module",
+  "overrides": {
+    "minimatch@3.1.5": {
+      "brace-expansion": "1.1.21"
+    },
+    "next@15.5.28": {
+      "postcss": "8.5.32"
+    }
+  }
 }
