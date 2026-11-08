@@ -27,8 +27,7 @@ export const viewport = {
 } satisfies Viewport;
 
 const siteUrl =
-  process.env.NEXT_PUBLIC_SITE_URL ??
-  "https://www.tochigi-sauna-neppakyoukai.jp";
+  process.env.NEXT_PUBLIC_SITE_URL ?? "https://tochigi-sauna-neppakyoukai.jp";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -43,7 +42,6 @@ export const metadata: Metadata = {
     "サウナイベント",
     "栃木サウナ熱波協会",
   ],
-  alternates: { canonical: "/" }, // 相対→絶対に解決される
   openGraph: {
     type: "website",
     siteName: "栃木サウナ熱波協会",
@@ -70,9 +68,11 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="ja">
-      <body className={`${geistSans.variable} ${geistMono.variable} antialiased`}>
+      <body
+        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+      >
         <ScrollToTopOnRouteChange />
-          {children}
+        {children}
       </body>
     </html>
   );

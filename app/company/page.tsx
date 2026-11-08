@@ -1,4 +1,12 @@
 import { shippori } from "@/app/lib/fonts";
+import { Metadata } from "next";
+import Link from "next/link";
+
+export const metadata: Metadata = {
+  alternates: {
+    canonical: "/company",
+  },
+};
 
 export default function CompanyPage() {
   return (
@@ -61,6 +69,14 @@ export default function CompanyPage() {
               </tr>
             </tbody>
           </table>
+        </div>
+        <div className="mt-10 text-center">
+          <Link
+            href="/"
+            className="inline-block text-blue-600 hover:underline rounded-lg px-8 py-3"
+          >
+            トップページへ戻る
+          </Link>
         </div>
       </div>
     </main>

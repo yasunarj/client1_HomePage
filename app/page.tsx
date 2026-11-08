@@ -16,6 +16,13 @@ import FadeInMain from "./components/sections/fadeIn/FadeInMain";
 import Header from "./components/layout/Header";
 import { SECTIONS } from "./lib/sections.flags";
 import RecruitSection from "./components/sections/RecruitSection";
+import { Metadata } from "next";
+
+export const metadata: Metadata = {
+  alternates: {
+    canonical: "/",
+  },
+};
 
 export default function Home() {
   return (

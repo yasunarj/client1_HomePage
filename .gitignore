@@ -31,3 +31,6 @@ dist/
 
 # Cloudflare Workersのローカル認証情報
 .dev.vars*
+
+# Next.jsのビルド情報
+*.tsbuildinfo

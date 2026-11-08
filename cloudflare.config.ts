@@ -24,3 +24,6 @@ export default defineConfig(({ mode }) => ({
     },
   }),
 }));
+
+// git push で本番のデプロイ
+// test のデプロイはCLIから手動でおこなう
