@@ -1,3 +1,5 @@
+import { Hand } from "lucide-react";
+
 export const staffList = [
   {
     name: "サウナ黒帯 山P",
@@ -61,5 +63,20 @@ export const staffList = [
     description:
       "県北最年長デビュー！！心地よい熱波を追求した、いい風特化型熱波師",
       handle: "harusun_bas_poke_neppa",
+  },
+  {
+    name: "サ哲",
+    role: "フリー熱波師",
+    src: "/images/satetsu.jpg",
+    title: "Sauna Hentaikiの弟子として熱波師デビュー！",
+    description: "日々練習を重ねながら、心も身体も温まる、熱い風を届けられる熱波師を目指しています。笑顔と元気を大切に、皆様にサウナの楽しさをお届けします！",
+    handle: "sa_tetsu0815"
+  },
+  {
+    name: "バロ",
+    role: "香操師",
+    src: "/images/baro.jpg",
+    description: "香りを操り嗅覚に訴える唯一無二の熱波",
+    handle: "meishou_baro"
   }
 ];
