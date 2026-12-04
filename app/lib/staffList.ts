@@ -1,5 +1,3 @@
-import { Hand } from "lucide-react";
-
 export const staffList = [
   {
     name: "サウナ黒帯 山P",
@@ -28,7 +26,7 @@ export const staffList = [
     role: "フリー熱波師",
     src: "/images/feretto.jpg",
     description:
-      "アロマの香りに合わせたキレイなミュージックロウリュは、いい香りを熱波に乗せて届けます。",
+      "アロマの香りに合わせたキレイなミュージックロウリュは、いい香りを熱波に乗せて届けます",
     handle: "syoc_37_aufguss/",
   },
   {
@@ -53,7 +51,7 @@ export const staffList = [
     src: "/images/Sauna_Hentaiki.jpg",
     title: "――「心の中から、熱くする」――",
     description:
-      "「毎日サウナ」での修行を経て、熱波師キャリア5年。サウナ室全体を巻き込み、その場にいる全員の「心と体」を熱くする圧倒的な一体感を演出。風と熱を自在に操り、サウナ室を極上の体験空間へ昇華させる。熱波師の育成や技術指導も手掛ける。",
+      "「毎日サウナ」での修行を経て、熱波師キャリア5年。サウナ室全体を巻き込み、その場にいる全員の「心と体」を熱くする圧倒的な一体感を演出。風と熱を自在に操り、サウナ室を極上の体験空間へ昇華させる。熱波師の育成や技術指導も手掛ける",
     handle: "sauna.hen.taiki.113721/",
   },
   {
@@ -76,7 +74,7 @@ export const staffList = [
     name: "バロ",
     role: "香操師",
     src: "/images/baro.jpg",
-    description: "香りを操り嗅覚に訴える唯一無二の熱波",
+    description: "香りを操り嗅覚に訴える唯一無二の熱波！目を閉じリラックスして受ける熱波で極上の整いへ",
     handle: "meishou_baro"
   }
 ];
